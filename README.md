@@ -7,7 +7,7 @@ untuk mengintip sinyal PWM, keluaran sensor, atau gelombang audio
 tanpa membeli osiloskop benaran.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/YA5NyVx3DwA
 
 ## Komponen
 
